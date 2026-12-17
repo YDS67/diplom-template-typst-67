@@ -71,6 +71,7 @@
   }
   show figure.caption.where(kind: table): set align(left)
   show table.cell: set align(left)
+  show table.cell: set text(hyphenate: true)
   // TODO: Расположить table.header по центру и сделать шрифт жирным
 
   set list(marker: [–], indent: indent, spacing: 1em)
