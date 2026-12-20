@@ -7,6 +7,7 @@
   hide-title,
   text-size,
   small-text-size,
+  font-family,
   indent,
   margin,
   title-footer-align,
@@ -22,7 +23,12 @@
 
   set page(margin: margin)
 
-  set text(size: text-size, lang: "ru", hyphenate: false)
+  set text(
+    size: text-size, 
+    lang: "ru", 
+    font: font-family,
+    hyphenate: false
+    )
 
   set par(
     justify: true,

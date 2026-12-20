@@ -36,7 +36,8 @@
 
 #let gost(
   title-template: templates.default,
-  text-size: (default: 14pt, small: 10pt),
+  text-size: (default: 14pt, small: 12pt),
+  font-family: "Times New Roman",
   indent: 1.25cm,
   margin: (left: 30mm, right: 15mm, top: 20mm, bottom: 20mm),
   title-footer-align: center,
@@ -76,6 +77,7 @@
     hide-title,
     text-size.default,
     text-size.small,
+    font-family,
     indent,
     margin,
     title-footer-align,
